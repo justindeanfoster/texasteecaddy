@@ -63,7 +63,7 @@ function HowItsMade() {
               className="w-full rounded-2xl bg-cream object-cover"
             />
             <p className="mt-3 text-center text-xs uppercase tracking-widest text-cream/50">
-              Handmade, Start to Finish
+              Good, Start to Finish
             </p>
           </div>
         </div>

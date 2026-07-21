@@ -5,7 +5,7 @@ function Hero() {
       <div className="relative mx-auto grid max-w-6xl gap-12 px-6 py-24 md:grid-cols-2 md:py-32">
         <div className="flex flex-col justify-center gap-6">
           <span className="w-fit rounded-full border border-star/40 bg-star/10 px-4 py-1 text-xs font-bold uppercase tracking-widest text-star">
-            Handcrafted in Texas
+            Designed in Texas
           </span>
           <h1 className="font-display text-5xl leading-[1.05] tracking-wide sm:text-6xl md:text-7xl">
             Your Whole Bag,
