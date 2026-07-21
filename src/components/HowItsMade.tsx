@@ -58,12 +58,12 @@ function HowItsMade() {
 
           <div className="rounded-3xl border border-cream/10 bg-leather-800 p-4 shadow-2xl">
             <img
-              src="/images/ttc-real.jpg"
-              alt="Finished Texas Tee Caddy leather holster on a workbench surrounded by leatherworking tools"
-              className="w-full rounded-2xl bg-cream object-cover"
+              src="/images/ttc-front.jpg"
+              alt="Texas Tee Caddy front panel with tee and divot tool slots plus the magnetic ball marker pocket"
+              className="w-full rounded-2xl bg-cream"
             />
             <p className="mt-3 text-center text-xs uppercase tracking-widest text-cream/50">
-              Good, Start to Finish
+              Front Panel
             </p>
           </div>
         </div>

@@ -26,7 +26,7 @@ const features = [
   {
     title: "Pocket-Sized Footprint",
     description:
-      "At just 4in x 2.75in, it clips to your belt or bag and disappears in your pocket between shots.",
+      "At just 4in x 2.75in, it clips to your belt, pants, or bag and can disappears in your pocket between shots.",
     icon: "▢",
   },
   {
