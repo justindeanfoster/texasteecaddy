@@ -37,12 +37,12 @@ function Hero() {
           <div className="absolute h-72 w-72 rounded-full bg-star/10 blur-3xl md:h-96 md:w-96" aria-hidden="true" />
           <div className="relative w-full max-w-md rounded-3xl border border-cream/10 bg-leather-800 p-4 shadow-2xl">
             <img
-              src="/images/front-panel.png"
-              alt="Texas Tee Caddy front panel diagram showing tee and divot tool slots plus the magnetic ball marker pocket"
+              src="/images/ttc-front.jpg"
+              alt="Texas Tee Caddy front panel with tee and divot tool slots plus the magnetic ball marker pocket"
               className="w-full rounded-2xl bg-cream"
             />
             <p className="mt-3 text-center text-xs uppercase tracking-widest text-cream/50">
-              Official Design Spec &mdash; Front Panel
+              Front Panel
             </p>
           </div>
         </div>
