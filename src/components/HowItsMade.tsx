@@ -23,50 +23,31 @@ function HowItsMade() {
   return (
     <section id="craftsmanship" className="bg-texasnavy py-24 text-cream">
       <div className="mx-auto max-w-6xl px-6">
-        <div className="grid gap-12 md:grid-cols-2 md:items-center">
-          <div>
-            <span className="text-xs font-bold uppercase tracking-widest text-star">
-              How it's made
-            </span>
-            <h2 className="mt-3 font-display text-4xl tracking-wide sm:text-5xl">
-              Cut, Folded, and Stitched by Hand
-            </h2>
-            <p className="mt-4 text-cream/80">
-              No mass-produced plastic. The Texas Tee Caddy is patterned from
-              a single piece of leather, so it holds its shape and wears in,
-              not out.
-            </p>
-
-            <ol className="mt-10 space-y-8">
-              {steps.map((s) => (
-                <li key={s.step} className="flex gap-5">
-                  <span className="font-display text-3xl text-star">
-                    {s.step}
-                  </span>
-                  <div>
-                    <h3 className="font-display text-xl tracking-wide">
-                      {s.title}
-                    </h3>
-                    <p className="mt-1 text-sm text-cream/70">
-                      {s.description}
-                    </p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </div>
-
-          <div className="rounded-3xl border border-cream/10 bg-leather-800 p-4 shadow-2xl">
-            <img
-              src="/images/ttc-front.jpg"
-              alt="Texas Tee Caddy front panel with tee and divot tool slots plus the magnetic ball marker pocket"
-              className="w-full rounded-2xl bg-cream"
-            />
-            <p className="mt-3 text-center text-xs uppercase tracking-widest text-cream/50">
-              Front Panel
-            </p>
-          </div>
+        <div className="mx-auto max-w-2xl text-center">
+          <span className="text-xs font-bold uppercase tracking-widest text-star">
+            How it's made
+          </span>
+          <h2 className="mt-3 font-display text-4xl tracking-wide sm:text-5xl">
+            Cut, Folded, and Stitched by Hand
+          </h2>
+          <p className="mt-4 text-cream/80">
+            No mass-produced plastic. The Texas Tee Caddy is patterned from
+            a single piece of leather, so it holds its shape and wears in,
+            not out.
+          </p>
         </div>
+
+        <ol className="mt-16 grid gap-10 sm:grid-cols-3">
+          {steps.map((s) => (
+            <li key={s.step} className="text-center sm:text-left">
+              <span className="font-display text-4xl text-star">{s.step}</span>
+              <h3 className="mt-2 font-display text-xl tracking-wide">
+                {s.title}
+              </h3>
+              <p className="mt-2 text-sm text-cream/70">{s.description}</p>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   );
