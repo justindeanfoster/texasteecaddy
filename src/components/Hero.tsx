@@ -2,8 +2,8 @@ function Hero() {
   return (
     <section className="relative overflow-hidden bg-texasnavy">
       <img
-        src="/images/ttc-real.jpg"
-        alt="Finished Texas Tee Caddy leather holster on a workbench surrounded by leatherworking tools"
+        src="/images/ttc-glamour.jpg"
+        alt="Texas Tee Caddy leather holster with tees and golf ball on a wood table"
         className="h-[34rem] w-full object-cover sm:h-[40rem] md:h-[46rem]"
       />
       <div

@@ -2,7 +2,7 @@ function InAction() {
   return (
     <section className="relative overflow-hidden bg-leather-900">
       <img
-        src="/images/ttc-inaction.jpg"
+        src="/images/ttc-action.jpg"
         alt="Texas Tee Caddy clipped to a golfer's belt on the course"
         className="h-[32rem] w-full object-cover opacity-90 sm:h-[36rem]"
       />

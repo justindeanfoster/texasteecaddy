@@ -48,6 +48,17 @@ function HowItsMade() {
             </li>
           ))}
         </ol>
+
+        <div className="mx-auto mt-16 max-w-3xl overflow-hidden rounded-3xl border border-cream/10 bg-leather-800 p-4 shadow-2xl">
+          <img
+            src="/images/ttc-workbench.jpg"
+            alt="Finished Texas Tee Caddy leather holster on a workbench surrounded by leatherworking tools"
+            className="w-full rounded-2xl bg-cream object-cover"
+          />
+          <p className="mt-3 text-center text-xs uppercase tracking-widest text-cream/50">
+            Handmade, Start to Finish
+          </p>
+        </div>
       </div>
     </section>
   );
