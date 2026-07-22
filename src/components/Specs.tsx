@@ -2,7 +2,7 @@ const dimensions = [
   { label: "Front Panel", value: '4in x 2.75in' },
   { label: "Back Panel (Strap Open)", value: '5.6in x 2.15in' },
   { label: "Full Strap, Pre-Fold", value: '13.6in x 2.75in' },
-  { label: "Tee Pockets", value: "7, plus 1 divot tool slot" },
+  { label: "Tee Pockets", value: "3, plus 1 divot tool slot" },
   { label: "Closure", value: "In-stitch magnets, fold-over strap" },
   { label: "Material", value: "Genuine leather, hand-stitched" },
 ];
@@ -27,7 +27,7 @@ function Specs() {
         <div className="mt-14 grid gap-10 lg:grid-cols-5 lg:items-center">
           <div className="lg:col-span-3 overflow-hidden rounded-2xl border border-leather-200 bg-white shadow-sm">
             <img
-              src="/images/full-spec.png"
+              src="/images/full-spec.jpg"
               alt="Full pattern specification for the Texas Tee Caddy showing front, back, and full-length leather strap dimensions"
               className="w-full"
             />

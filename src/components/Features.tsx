@@ -8,7 +8,7 @@ const features = [
   {
     title: "Tee & Divot Tool Storage",
     description:
-      "Seven snug leather pockets hold a full set of tees plus your divot tool, keeping everything upright and easy to grab.",
+      "Three snug leather pockets hold a full set of tees plus your divot tool, keeping everything upright and easy to grab.",
     icon: "✒",
   },
   {
