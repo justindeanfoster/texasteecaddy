@@ -13,15 +13,15 @@ const steps = [
   },
   {
     step: "03",
-    title: "Stamped & Magnetized",
+    title: "Pressed & Magnetized",
     description:
-      "A Texas star is hand-tooled into the closure flap, and in-stitch magnets are set for the ball marker and the secure snap closure.",
+      "The Texas Tee Caddy name is pressed into the closure flap, and in-stitch magnets are set for the ball marker and the secure snap closure.",
   },
 ];
 
 function HowItsMade() {
   return (
-    <section id="craftsmanship" className="bg-texasnavy py-24 text-cream">
+    <section id="craftsmanship" className="scroll-mt-20 bg-texasnavy py-24 text-cream">
       <div className="mx-auto max-w-6xl px-6">
         <div className="mx-auto max-w-2xl text-center">
           <span className="text-xs font-bold uppercase tracking-widest text-star">
@@ -49,15 +49,27 @@ function HowItsMade() {
           ))}
         </ol>
 
-        <div className="mx-auto mt-16 max-w-3xl overflow-hidden rounded-3xl border border-cream/10 bg-leather-800 p-4 shadow-2xl">
-          <img
-            src="/images/ttc-workbench.jpg"
-            alt="Finished Texas Tee Caddy leather holster on a workbench surrounded by leatherworking tools"
-            className="w-full rounded-2xl bg-cream object-cover"
-          />
-          <p className="mt-3 text-center text-xs uppercase tracking-widest text-cream/50">
-            Handmade, Start to Finish
-          </p>
+        <div className="mt-16 grid gap-6 md:grid-cols-2">
+          <figure className="overflow-hidden rounded-3xl border border-cream/10 shadow-2xl">
+            <img
+              src="/images/ttc-closed-wordmark.webp"
+              alt="Closed Texas Tee Caddy with the name pressed into the leather flap, surrounded by leatherworking tools"
+              width={1152}
+              height={864}
+              loading="lazy"
+              className="aspect-[4/3] w-full object-cover"
+            />
+          </figure>
+          <figure className="overflow-hidden rounded-3xl border border-cream/10 shadow-2xl">
+            <img
+              src="/images/ttc-standing-workbench.webp"
+              alt="Texas Tee Caddy standing open on the workbench next to waxed thread and an awl"
+              width={1152}
+              height={864}
+              loading="lazy"
+              className="aspect-[4/3] w-full object-cover"
+            />
+          </figure>
         </div>
       </div>
     </section>

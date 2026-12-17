@@ -9,7 +9,7 @@ const dimensions = [
 
 function Specs() {
   return (
-    <section id="specs" className="bg-cream py-24">
+    <section id="specs" className="scroll-mt-20 bg-cream py-24">
       <div className="mx-auto max-w-6xl px-6">
         <div className="mx-auto max-w-2xl text-center">
           <span className="text-xs font-bold uppercase tracking-widest text-texasred">

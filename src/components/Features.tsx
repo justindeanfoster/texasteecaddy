@@ -12,9 +12,9 @@ const features = [
     icon: "✒",
   },
   {
-    title: "Hand-Stamped Texas Star",
+    title: "Lone Star Divot Tool",
     description:
-      "Every caddy is finished with a hand-tooled Lone Star stamp on genuine leather — no two are exactly alike.",
+      "A steel divot tool with a Texas star cut clean through it, riding in its own stitched leather sleeve.",
     icon: "★",
   },
   {
@@ -26,7 +26,7 @@ const features = [
   {
     title: "Pocket-Sized Footprint",
     description:
-      "At just 4in x 2.75in, it clips to your belt, pants, or bag and can disappears in your pocket between shots.",
+      "At just 4in x 2.75in, it clips to your belt, pants, or bag and disappears into your pocket between shots.",
     icon: "▢",
   },
   {
@@ -39,7 +39,7 @@ const features = [
 
 function Features() {
   return (
-    <section id="features" className="bg-cream py-24">
+    <section id="features" className="scroll-mt-20 bg-cream py-24">
       <div className="mx-auto max-w-6xl px-6">
         <div className="mx-auto max-w-2xl text-center">
           <span className="text-xs font-bold uppercase tracking-widest text-texasred">

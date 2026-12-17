@@ -1,0 +1,9 @@
+{
+  "rewrites": [{ "source": "/customize", "destination": "/index.html" }],
+  "functions": {
+    "api/reserve.ts": {
+      "includeFiles": "public/**",
+      "maxDuration": 15
+    }
+  }
+}
